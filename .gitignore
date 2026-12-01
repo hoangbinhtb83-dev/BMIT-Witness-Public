@@ -1,0 +1,19 @@
+# Public-evidence repository: never publish secrets or exports
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.asc
+*.kdbx
+*.age
+*.sql
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.log
+**/node_modules/
+**/.DS_Store
